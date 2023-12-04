@@ -127,7 +127,7 @@ SwimmingInCratesPuzzleEnd
 
 ```
 SwimmingInCratesPuzzleStart: Escort Mission B by Teal Knight`
-{"layers":2,"level_author":"Teal Knight","level_name":"Escort Mission B","level_replay":"Escort Mission B$mturn=223$ddwssssadwaaadddwwaaadddssdawwwssssadwaaaaaddddddawwwssssadwaaaawsdsawassasdwwwaasdwsadsdwwdadsdadsssaaawwwwsssdsddaawwwssawwwsssdwwwdaasadsswwawdddsddwaawwddddwwaaaasdasassawwwsassddwwwsssadaawdawwdssawwdsssawdadwdddddsddd","map_x_max":12,"map_y_max":11,"wiring":""}`
+{"layers":2,"level_author":"Teal Knight","level_name":"Escort Mission B","level_replay":"Escort Mission B$mturn=223$ddwssssadwaaadddwwaaadddssdawwwssssadwaaaaaddddddawwwssssadwaaaawsdsawassasdwwwaasdwsadsdwwdadsdadsssaaawwwwsssdsddaawwwssawwwsssdwwwdaasadsswwawdddsddwaawwddddwwaaaasdasassawwwsassddwwwsssadaawdawwdssawwdsssawdadwdddddsddd","map_x_max":12,"map_y_max":12,"wiring":""}`
 LAYER 0:`
 -1,-1,-1,-1,00,00,00,00,00,00,00,-1,-1`
 -1,18,18,18,00,18,18,18,18,18,00,18,-1`
@@ -140,6 +140,7 @@ LAYER 0:`
 18,00,18,18,18,18,18,18,18,18,00,18,-1`
 18,00,19,19,19,19,19,19,19,19,00,18,-1`
 -1,00,-1,-1,-1,-1,-1,-1,-1,-1,00,-1,-1`
+-1,00,-1,-1,-1,-1,-1,-1,-1,-1,00,-1,-1`
 -1,00,00,00,00,00,00,00,00,00,00,-1,-1`
 `
 LAYER 1:`
@@ -151,6 +152,7 @@ LAYER 1:`
 -1,-1,-1,25,-1,-1,-1,-1,-1,-1,-1,-1,-1`
 -1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
 -1,-1,-1,-1,-1,-1,-1,-1,24,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
 -1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
 -1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
 -1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
