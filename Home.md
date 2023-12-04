@@ -125,6 +125,7 @@ SwimmingInCratesPuzzleEnd
 
 # Which Switch by nathanisbored
 
+```
 SwimmingInCratesPuzzleStart: Which Switch by nathanisbored`
 {"layers":3,"level_author":"nathanisbored","level_name":"Which Switch","level_replay":"Which Switch$mturn=142$wawaasdwdsswwwdddddsssdswawwdwwdddwddaawassssdsawwwwwwaaaaaawaaaaaaaaasssssssddwdwwddddddddddaaaaaaaawaasdddsdwwsasdwdddddssddddddddwwaawwdwdw","map_x_max":21,"map_y_max":8,"wiring":""}`
 LAYER 0:`
@@ -160,6 +161,7 @@ LAYER 2:`
 -1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
 -1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1`
 SwimmingInCratesPuzzleEnd
+```
 
 # Escort Mission B by Teal Knight
 
