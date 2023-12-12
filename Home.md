@@ -6,14 +6,14 @@ I'll organize these in rough difficulty/complexity order rather than creation or
 
 ```
 SwimmingInCratesPuzzleStart: Room 5 (Decheesed) by Teal Knight`
-{"layers":3,"level_author":"Teal Knight","level_name":"Room 5 (Decheesed)","level_replay":"Room 5 (Decheesed)$mturn=52$dwwwwdasssswdsaawwwdswdaswwasssdsawdswdsawwwassaawww","map_x_max":6,"map_y_max":6,"wiring":""}`
+{"layers":3,"level_author":"Teal Knight","level_name":"Room 5 (Decheesed)","level_replay":"Room 5 (Decheesed)$mturn=52$dwwwwdasdasasdswdsawwwwasssdsaadwdswdsawwwasssaawwww","map_x_max":6,"map_y_max":6,"wiring":""}`
 LAYER 0:`
 00,00,00,-1,-1,-1,00`
 00,18,00,18,18,18,00`
 00,18,00,18,18,18,00`
 00,18,00,18,18,00,00`
+00,18,00,18,18,18,00`
 00,18,18,18,18,18,00`
-00,00,00,18,18,18,00`
 00,00,00,00,00,00,00`
 `
 LAYER 1:`
@@ -21,8 +21,8 @@ LAYER 1:`
 -1,02,-1,-1,-1,14,-1`
 -1,05,-1,-1,04,14,-1`
 -1,05,-1,-1,04,-1,-1`
--1,05,05,-1,04,06,-1`
--1,-1,-1,01,04,06,-1`
+-1,05,-1,-1,04,06,-1`
+-1,05,-1,01,04,06,-1`
 -1,-1,-1,-1,-1,-1,-1`
 `
 LAYER 2:`
