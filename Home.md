@@ -42,7 +42,7 @@ Another variant, still has multiple solutions but all possible solutions are coo
 
 ```
 SwimmingInCratesPuzzleStart: Room 5 (Decheesed) v3 by Teal Knight`
-{"layers":3,"level_author":"Teal Knight","level_name":"Room 5 (Decheesed) v3","level_replay":"Room 5 (Decheesed) v3$mturn=42$dwdsawwwdawdwasdwaswasdsswdsawwwasssaawwww","map_x_max":6,"map_y_max":6,"wiring":""}`
+{"layers":3,"level_author":"Teal Knight","level_name":"Room 5 (Decheesed) v3","level_replay":"Room 5 (Decheesed) v3$mturn=40$ddawwwdawdwasdwaswasdsswdsawwwasssaawwww","map_x_max":6,"map_y_max":6,"wiring":""}`
 LAYER 0:`
 00,00,00,-1,-1,-1,00`
 00,18,00,-1,-1,-1,00`
