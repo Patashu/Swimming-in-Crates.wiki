@@ -169,24 +169,24 @@ SwimmingInCratesPuzzleEnd
 
 ```
 SwimmingInCratesPuzzleStart: Candyban 1 by Patashu`
-{"layers":3,"level_author":"Patashu","level_name":"Candyban 1","level_replay":"Candyban 1$mturn=65$wdsswwwddssssaadawwwwddsssswsaawdawwdasssddsddwwawasadwwadaaasaas","map_x_max":8,"map_y_max":6,"wiring":"0->0,1->1,2->2"}`
+{"layers":3,"level_author":"Patashu","level_name":"Candyban 1","level_replay":"Candyban 1$mturn=57$wdsswwwddssssaadawwwwddsssswsaawddaawwdassdddwasadaaawaas","map_x_max":8,"map_y_max":6,"wiring":"0->0,1->1,2->2"}`
 LAYER 0:`
 -1,-1,-1,00,00,00,00,00,-1`
 -1,-1,00,00,18,18,18,00,00`
 00,00,00,18,18,18,18,18,00`
 00,05,05,18,18,00,18,18,00`
-00,05,00,18,18,18,18,18,18`
-00,02,00,00,18,18,18,00,18`
-00,00,00,00,00,00,18,18,18`
+00,05,00,18,18,18,18,18,00`
+00,02,00,00,18,18,18,00,00`
+00,00,00,00,00,00,00,00,-1`
 `
 LAYER 1:`
 -1,-1,-1,-1,-1,-1,-1,-1,-1`
 -1,-1,-1,-1,-1,-1,-1,-1,-1`
 -1,-1,-1,-1,-1,16,-1,04,-1`
 -1,-1,-1,01,10,-1,-1,04,-1`
--1,-1,-1,-1,-1,08,-1,04,21`
--1,-1,-1,-1,-1,-1,-1,-1,21`
--1,-1,-1,-1,-1,-1,21,21,21`
+-1,-1,-1,-1,-1,08,-1,04,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
+-1,-1,-1,-1,-1,-1,-1,-1,-1`
 `
 LAYER 2:`
 -1,-1,-1,-1,-1,-1,-1,-1,-1`
